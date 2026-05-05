@@ -4,7 +4,7 @@ import { colors } from '../../styles'
 export const Overlay = styled.div`
   position: fixed;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.8);
   z-index: 950;
 `
 
@@ -13,12 +13,12 @@ export const Sidebar = styled.aside`
   right: 0;
   top: 0;
   z-index: 951;
-  background-color: ${colors.cartDark};
+  background-color: ${colors.primary};
   width: 100%;
   max-width: 360px;
   height: 100vh;
   overflow-y: auto;
-  padding: 40px 16px 24px;
+  padding: 8px;
 `
 
 export const Form = styled.form`
@@ -46,7 +46,7 @@ export const Label = styled.label`
 `
 
 export const Input = styled.input`
-  background-color: ${colors.white};
+  background-color: ${colors.cream};
   border: 1px solid ${colors.white};
   color: ${colors.darkText};
   font-size: 14px;
@@ -61,9 +61,9 @@ export const Row = styled.div`
 `
 
 export const Button = styled.button`
-  background-color: ${colors.primary};
+  background-color: ${colors.cream};
   border: none;
-  color: ${colors.white};
+  color: ${colors.primary};
   cursor: pointer;
   font-size: 14px;
   font-weight: 700;
@@ -78,9 +78,9 @@ export const Button = styled.button`
 `
 
 export const SecondaryButton = styled.button`
-  background: none;
-  border: 1px solid ${colors.white};
-  color: ${colors.white};
+  background: ${colors.cream};
+  border: 1px solid ${colors.cream};
+  color: ${colors.primary};
   cursor: pointer;
   font-size: 14px;
   font-weight: 700;
