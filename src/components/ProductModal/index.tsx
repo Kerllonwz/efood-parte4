@@ -32,9 +32,8 @@ const ProductModal = ({ item, onClose }: Props) => {
           <S.ProductTitle>{item.nome}</S.ProductTitle>
           <S.ProductDescription>{item.descricao}</S.ProductDescription>
           <S.ProductPortion>Porção: {item.porcao}</S.ProductPortion>
-          <S.AddButton onClick={handleAdd}>
-            Adicionar ao carrinho - R$ {formatPrice(item.preco)}
-          </S.AddButton>
+          <S.Price>R$ {formatPrice(item.preco)}</S.Price>
+          <S.AddButton onClick={handleAdd}>Adicionar ao carrinho</S.AddButton>
         </S.ProductInfo>
       </S.Modal>
     </S.Overlay>

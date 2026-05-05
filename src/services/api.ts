@@ -9,8 +9,9 @@ export const fetchRestaurants = async (): Promise<Restaurant[]> => {
 }
 
 export const fetchRestaurantById = async (id: number): Promise<Restaurant | undefined> => {
-  const restaurants = await fetchRestaurants()
-  return restaurants.find((r) => r.id === id)
+  const response = await fetch(`${BASE_URL}/restaurantes/${id}`)
+  if (!response.ok) throw new Error('Erro ao buscar restaurante')
+  return response.json()
 }
 
 export const checkoutOrder = async (payload: unknown) => {
@@ -23,7 +24,7 @@ export const checkoutOrder = async (payload: unknown) => {
   })
 
   if (!response.ok) {
-    throw new Error('Nao foi possivel concluir o pedido.')
+    throw new Error('Não foi possível concluir o pedido.')
   }
 
   return response.json()

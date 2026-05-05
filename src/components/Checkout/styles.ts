@@ -6,27 +6,29 @@ export const Overlay = styled.div`
   inset: 0;
   background-color: rgba(0, 0, 0, 0.7);
   z-index: 950;
-  display: flex;
-  justify-content: flex-end;
 `
 
 export const Sidebar = styled.aside`
-  background-color: ${colors.primary};
-  width: 360px;
-  max-width: 100%;
-  min-height: 100%;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 951;
+  background-color: ${colors.cartDark};
+  width: 100%;
+  max-width: 360px;
+  height: 100vh;
   overflow-y: auto;
-  padding: 32px 8px;
+  padding: 40px 16px 24px;
 `
 
 export const Form = styled.form`
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 `
 
 export const Title = styled.h2`
-  color: ${colors.cream};
+  color: ${colors.white};
   font-size: 16px;
   font-weight: 700;
   line-height: 1.35;
@@ -34,7 +36,7 @@ export const Title = styled.h2`
 `
 
 export const Label = styled.label`
-  color: ${colors.cream};
+  color: ${colors.white};
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -44,12 +46,12 @@ export const Label = styled.label`
 `
 
 export const Input = styled.input`
-  background-color: ${colors.cream};
-  border: 1px solid ${colors.cream};
-  color: #4b4b4b;
+  background-color: ${colors.white};
+  border: 1px solid ${colors.white};
+  color: ${colors.darkText};
   font-size: 14px;
   font-weight: 700;
-  height: 32px;
+  height: 36px;
   padding: 0 8px;
 `
 
@@ -59,14 +61,14 @@ export const Row = styled.div`
 `
 
 export const Button = styled.button`
-  background-color: ${colors.cream};
+  background-color: ${colors.primary};
   border: none;
-  color: ${colors.primary};
+  color: ${colors.white};
   cursor: pointer;
   font-size: 14px;
   font-weight: 700;
   margin-top: 16px;
-  padding: 10px;
+  padding: 12px;
   width: 100%;
 
   &:disabled {
@@ -77,18 +79,18 @@ export const Button = styled.button`
 
 export const SecondaryButton = styled.button`
   background: none;
-  border: 2px solid ${colors.cream};
-  color: ${colors.cream};
+  border: 1px solid ${colors.white};
+  color: ${colors.white};
   cursor: pointer;
   font-size: 14px;
   font-weight: 700;
-  padding: 9px;
+  padding: 11px;
   width: 100%;
 `
 
 export const Error = styled.p`
-  background-color: ${colors.cream};
-  color: ${colors.primary};
+  color: ${colors.white};
+  background-color: ${colors.primary};
   font-size: 13px;
   font-weight: 700;
   margin-top: 8px;
@@ -96,11 +98,11 @@ export const Error = styled.p`
 `
 
 export const Confirmation = styled.div`
-  color: ${colors.cream};
+  color: ${colors.white};
 `
 
 export const Text = styled.p`
-  color: ${colors.cream};
+  color: ${colors.white};
   font-size: 14px;
   line-height: 1.5;
   margin: 16px 0;
